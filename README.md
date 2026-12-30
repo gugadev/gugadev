@@ -6,30 +6,6 @@
 
 I'm Gustavo, **Senior Engineer** currently working at [Globant](https://globant.com). I love coding, solving problems and creating new things! I like computers since I was a child, always fascinated about how things work. A bit later, I started to coding my first apps, websites and tools. Currently, I'm working on a side project that mixes technology and 🐕 .
 
-## Languages & Frameworks
-
-- JavaScript/TypeScript
-- Node.js
-- Fastify
-- NestJS
-- GraphQL
-- Drizzle
-- Prisma
-- Angular
-- React
-- Next.js
-- Astro
-- Expo
-- Flutter
-- Docker
-- Agentic Development (OpenCode, CC, etc.)
-
-### Currently learning
-
-- Golang
-- Java / C#
-- Google Cloud
-
 ## Featured projects
 
 I've worked on several projects, but these two are
